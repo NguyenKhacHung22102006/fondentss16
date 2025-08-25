@@ -1,0 +1,25 @@
+.button-container {
+  background-color: #2c2c2c;
+  padding: 16px;
+}
+
+.btn {
+  border: none;
+  padding: 8px 16px;
+  margin: 4px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: white;
+}
+
+.btn-primary { background-color: #0d6efd; }
+.btn-secondary { background-color: #6c757d; }
+.btn-success { background-color: #198754; }
+.btn-warning { background-color: #ffc107; color: black; }
+.btn-danger { background-color: #dc3545; }
+.btn-info { background-color: #0dcaf0; color: black; }
+.btn-light { background-color: #f8f9fa; color: black; border: 1px solid #ddd; }
+.btn-dark { background-color: #212529; }
+.btn-link { background: none; color: #0d6efd; text-decoration: underline; }
